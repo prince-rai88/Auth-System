@@ -7,8 +7,11 @@ from .serializers import TaskSerializer
 
 
 class TaskViewSet(viewsets.ModelViewSet):
+    queryset = Task.objects.all()
     serializer_class = TaskSerializer
     permission_classes = [IsAuthenticated, IsAdminOrOwner]
+    lookup_field = "id"
+    lookup_value_regex = r"\\d+"
 
     def get_queryset(self):
         user = self.request.user
