@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+*.log
+*.pot
+local_settings.py
+.env
+.env.*
+
+# Virtualenv
+.venv/
+venv/
+ENV/
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+
+# Vite
+.vite/
+
+# Coverage
+htmlcov/
+.coverage
+
+# IDE
+.vscode/
+.idea/
